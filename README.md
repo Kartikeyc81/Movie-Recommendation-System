@@ -118,6 +118,7 @@ Interactive application creation.
 Git and GitHub.
 
 AUTHOR
+
 Kartikey
 
 This project was created (as both a self-learning and showcase project) to help develop my knowledge of Machine Learning and Recommendation Systems.
