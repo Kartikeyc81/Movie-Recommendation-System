@@ -30,8 +30,8 @@ Project
 Movie-Recommendation-System/
 │
 ├── data/
-│   ├── movies.csv
-│   └── ratings.csv
+|      └── movies.csv
+│   
 │
 ├── notebooks/
 │   └── movie_recommendation.ipynb
@@ -54,7 +54,7 @@ Using ipywidgets, a search facility is added to Jupyter Notebooks. Users can typ
 Installation
 1. Download code
 ```bash
-git clone https://github.com/YOUR-USERNAME/Movie-Recommendation-System.git
+git clone https://github.com/Kartikeyc81/Movie-Recommendation-System.git
 ```
 2. Change directory to Project Folder
 ```bash
