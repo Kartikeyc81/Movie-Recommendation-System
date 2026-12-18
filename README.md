@@ -1,4 +1,4 @@
-Movie Recommender
+MOVIE RECOMMENDER
 
 I have created a movie search and recommendation system (prototype) using Python – along with Pandas, NumPy and Scikit-learn.
 
@@ -6,7 +6,7 @@ The aim of this project is to create a tool which enables users to search for mo
 
 TF-IDF and Cosine Similarity are used to compare movies and find those most similar to a search query.
 
-## Features
+FEATURES
 
 Search for movies (within a Jupyter Notebook).
 Clean movie titles.
@@ -17,7 +17,8 @@ Use Cosine Similarity to determine similarity between movies.
 Find the top 5 most similar movies to a search query.
 Show similarity values for movies along with details about them.
 
-Manipulate data using Pandas.
+TECHNOLOGIES USED
+
 Tools
 Python
 Pandas
@@ -30,8 +31,8 @@ Project
 Movie-Recommendation-System/
 │
 ├── data/
-│   ├── movies.csv
-│   └── ratings.csv
+|      └── movies.csv
+│   
 │
 ├── notebooks/
 │   └── movie_recommendation.ipynb
@@ -40,7 +41,8 @@ Movie-Recommendation-System/
 ├── requirements.txt
 └── .gitignore
 ```
-How It Works
+HOW IT WORKS
+
 1. Load data
 Data relating to movies is loaded into Pandas DataFrames. Movie titles are then processed.
 2. Convert to TF-IDF vectors
@@ -54,7 +56,7 @@ Using ipywidgets, a search facility is added to Jupyter Notebooks. Users can typ
 Installation
 1. Download code
 ```bash
-git clone https://github.com/YOUR-USERNAME/Movie-Recommendation-System.git
+git clone https://github.com/Kartikeyc81/Movie-Recommendation-System.git
 ```
 2. Change directory to Project Folder
 ```bash
@@ -78,16 +80,22 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 Launch Jupyter Notebook and open the notebook file in the notebooks sub-folder. Then run the notebook (by running each of its cells).
-Project
-This is the first version of the system – for searching for, and finding movies similar to, a search query.
-What has been done
+
+PROJECT
+
+This is the first version of the system – for searching and finding movies similar to, a search query.
+
+COMPLETED
+
 Loaded data.
 Processed data.
 Converted movie titles to TF-IDF vectors.
 Calculated similarity between movies using Cosine Similarity.
 Identified top 5 most similar movies.
 Provided interactive search functionality (within Jupyter Notebooks).
-What will be done next
+
+FUTURE IMPROVEMENTS
+
 Add functionality to filter movies based on movie details (such as genre) – content based filtering.
 Add functionality to filter movies based on user movie ratings – collaborative filtering.
 Implement a combined approach to recommend movies to users.
@@ -96,8 +104,11 @@ Evaluate recommendations.
 Integrate with FastAPI (to provide back-end functionality).
 Integrate with React (to provide front-end functionality).
 Deploy the system.
-Skills
+
+SKILLS
+
 As part of this project I am developing my skills in:
+
 Python.
 Pandas (for data handling).
 Data processing – including use of NLP.
@@ -105,6 +116,9 @@ TF-IDF.
 Similarity searches.
 Interactive application creation.
 Git and GitHub.
-Me
+
+AUTHOR
+
+Kartikey
 
 This project was created (as both a self-learning and showcase project) to help develop my knowledge of Machine Learning and Recommendation Systems.
